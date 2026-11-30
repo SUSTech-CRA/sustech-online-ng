@@ -50,7 +50,7 @@ by [@jerrylususu](https://github.com/jerrylususu)
 ### 一键开启远程桌面功能并修改端口为 13389 的注册表文件:
 by [@BadBoyGuangzhi](https://github.com/BadBoyGuangzhi)
 
-打开记事本，复制下方文本到记事本内，另存为 ``xxx.reg`` 文件，右键管理员运行即可（已经开启过的也可以使用此文件修改端口为13389，不会重复添加导致冲突）。或者也可以直接使用成品 [点我下载成品](https://raw.githubusercontent.com/SUSTC/sustech-online-ng/master/docs/files/rdp-13389.reg)
+打开记事本，复制下方文本到记事本内，另存为 ``xxx.reg`` 文件，右键管理员运行即可（已经开启过的也可以使用此文件修改端口为13389，不会重复添加导致冲突）。或者也可以直接使用成品 [点我下载成品](https://sustech.online/assets/files/rdp-13389.reg)
 
 ```
 Windows Registry Editor Version 5.00

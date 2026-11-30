@@ -172,14 +172,14 @@
 >
 > ### 空间利用的小建议
 >
-> ![使用床头挂篮储物](https://mirrors.sustech.edu.cn/git/sustech-online/sustech-online-ng/-/raw/master/docs/life/dormitory/挂篮.jpg)
+> ![使用床头挂篮储物](./挂篮.jpg)
 >
 > 使用床头挂篮储物
 >
-> ![充分利用书柜](https://mirrors.sustech.edu.cn/git/sustech-online/sustech-online-ng/-/raw/master/docs/life/dormitory/充分利用书柜.jpg)
+> ![充分利用书柜](./充分利用书柜.jpg)
 >
 > 充分利用书柜
 >
-> ![健忘症必备神器](https://mirrors.sustech.edu.cn/git/sustech-online/sustech-online-ng/-/raw/master/docs/life/dormitory/健忘症必备神器.jpg)
+> ![健忘症必备神器](./健忘症必备神器.jpg)
 >
 > 健忘症必备神器

@@ -38,7 +38,7 @@
 
 查看南科手册的[🏫建筑与设施部分](/facility/)，看看校园内都有哪些建筑，他们的功能都是什么。或是在[全景看校园](/facility/#全景看校园)，一窥航拍的南科大。*（由于疫情缘故，全景航拍都是2019暑假拍摄的，今年没有更新。全景里面的许多建筑都已经完工，在开学之后就可以使用啦！）*。
 
-![湖畔全景](https://mirrors.sustech.edu.cn/git/sustech-online/sustech-online-ng/-/raw/master/docs/facility/campus-pano.jpg)
+![湖畔全景](/facility/campus-pano.jpg)
 
 你也可以在南科大官网中的[南科视界](https://www.sustech.edu.cn/zh/gallery.html)栏目查看最新的校园照片。
 

@@ -38,7 +38,7 @@ export default defineUserConfig({
         ['meta', {
             prefix: ogprefix,
             property: 'og:image',
-            content: 'https://mirrors.sustech.edu.cn/git/sustech-online/sustech-online-ng/-/raw/master/docs/assets/og-image.png'
+            content: 'https://sustech.online/assets/og-image.png'
         }],
         ['meta', { prefix: ogprefix, property: 'og:article:author', content: author }],
         ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],

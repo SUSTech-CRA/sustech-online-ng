@@ -26,7 +26,7 @@
 
 可使用 **车来了** 微信小程序/ App、**高德地图**、**Apple Map**等平台，查看实时公交信息及发车预测。
 
-校园周边公交站及公交线路信息列表，列表更新于 2025.05 线路图更新于 2024.05 ：[点击这里下载校园周边公交线路图（PDF）](https://mirrors.sustech.edu.cn/git/sustech-online/sustech-online-ng/-/raw/master/docs/transport/bus_routes_sustech.pdf)
+校园周边公交站及公交线路信息列表，列表更新于 2025.05 线路图更新于 2024.05 ：[点击这里下载校园周边公交线路图（PDF）](https://sustech.online/transport/bus_routes_sustech.pdf)
 
 * 南方科技大学①（公交站）：高峰55路（原M554路）
   - 学苑大道西行/西丽方向，校园一号门东侧（出门左转）沿学苑大道约150m处，亦可通过二号门步行到达
@@ -51,7 +51,7 @@
 
 ### 深圳地铁线路图（2025年）
 
-![szmc-system-map-early-2024](https://mirrors.sustech.edu.cn/git/sustech-online/sustech-online-ng/-/raw/master/docs/transport/szmc-system-map-early-2024.jpg)
+![szmc-system-map-early-2024](./szmc-system-map-early-2024.jpg)
 
 ### 乘坐市内公共交通
 

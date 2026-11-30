@@ -6,9 +6,9 @@
 
 - [下载校历](https://sustech.edu.cn/uploads/images/2025/11/25155122_83600.jpg)
 
-<a data-fancybox title="" href="https://mirrors.sustech.edu.cn/git/sustech-online/sustech-online-ng/-/raw/master/docs/calendar/pic/2026-1.jpg">![](./pic/2026-1.jpg)</a>
+<a data-fancybox title="" href="/calendar/pic/2026-1.jpg">![](/calendar/pic/2026-1.jpg)</a>
 
-<a data-fancybox title="" href="https://mirrors.sustech.edu.cn/git/sustech-online/sustech-online-ng/-/raw/master/docs/calendar/pic/2026-2.jpg">![](./pic/2026-2.jpg)</a>
+<a data-fancybox title="" href="/calendar/pic/2026-2.jpg">![](/calendar/pic/2026-2.jpg)</a>
 
 ## 历史校历（存档）
 
