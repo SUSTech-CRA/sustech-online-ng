@@ -6,7 +6,7 @@
 
 ## 2026-12-04 周五
 
-- 13:30 - [《鸿蒙生态·星光学院（Harmony Ecosystem · Starlight Academy）》专家讲师：鸿蒙生态服务·星光学院：HarmonyOS应用开发者培训（高校专场）](2026-12-04T13-30-00_专家讲师.md)
+- 13:30 - [《Harmony Ecosystem · Starlight Academy 人才培养计划 (Harmony Ecosystem · Starlight Academy talent cultivation program)》专家讲师 (Expert Lecturers)：鸿蒙生态·星光学院：HarmonyOS应用开发者培训（高校专场）](2026-12-04T13-30-00_专家讲师.md)
 - 16:00 - [《科学大讲堂 第266期》夏幼南 教授：纳米材料研究三十载：从基础到应用](2026-12-04T16-00-00_夏幼南.md)
 
 ## 2026-12-03 周四
