@@ -8,6 +8,10 @@
 
 - 16:30 - [《医学院大讲堂 第430期》周玉杰 二级教授：心血管疾病诊疗新进展](2026-12-07T16-30-00_周玉杰.md)
 
+## 2026-12-06 周日
+
+- 16:30 - [《南科大材料杰出讲座系列 第49期》马恩 教授：如何写好科学论文](2026-12-06T16-30-00_马恩.md)
+
 ## 2026-12-04 周五
 
 - 13:30 - [《Harmony Ecosystem · Starlight Academy 人才培养计划 (Harmony Ecosystem · Starlight Academy talent cultivation program)》专家讲师 (Expert Lecturers)：鸿蒙生态·星光学院：HarmonyOS应用开发者培训（高校专场）](2026-12-04T13-30-00_专家讲师.md)
