@@ -13,26 +13,44 @@ jobs:
       cancel-in-progress: true
     runs-on: ubuntu-latest
     name: sync site to sustech git
-    if: github.event_name != 'pull_request' && github.repository_owner == 'SUSTech-CRA'
+    if: >-
+      github.repository_owner == 'SUSTech-CRA' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'push' && github.ref == 'refs/heads/master'))
     steps:
     - name: Push to sustech-git
       run: |
-        tmp_dir=$(mktemp -d -t ci-XXXXXXXXXX)
-        echo $tmp_dir
-        cd $tmp_dir
-        git clone --bare "${GITHUB_REPO_URL}" this_repo
+        set -euo pipefail
+        cd "$RUNNER_TEMP"
+        rm -rf this_repo
+        # 只克隆 master，配合 --prune 让镜像站删掉其他分支（含 gh-pages）
+        git clone --quiet --bare --single-branch --branch master "${GITHUB_REPO_URL}" this_repo
         cd this_repo
         git config --global http.version HTTP/1.1
         git config --global http.postBuffer 1048576000
         git config --global https.postBuffer 1048576000
-        export GIT_TRACE_PACKET=1
-        export GIT_TRACE=1
-        export GIT_CURL_VERBOSE=1
-        git push --verbose --force --mirror "https://${USER}:${PERSONAL_TOKEN}@${REMOTE_REPO_URL}"
+        echo "::group::refs to push"
+        git for-each-ref --format='%(objectname:short) %(refname)'
+        echo "::endgroup::"
+        git push --verbose --force --prune \
+          "https://${USER}:${PERSONAL_TOKEN}@${REMOTE_REPO_URL}" \
+          'refs/heads/*:refs/heads/*'
       env:
         USER: ${{ secrets.SUSTECH_GITLAB_SYNC_USER }}
         PERSONAL_TOKEN: ${{ secrets.SUSTECH_GITLAB_SYNC_TOKEN }}
         GITHUB_REPO_URL: https://github.com/SUSTech-CRA/sustech-online-ng.git
+        REMOTE_REPO_URL: "mirrors.sustech.edu.cn/git/sustech-online/sustech-online-ng.git"
+
+    - name: Retry with HTTP trace on failure
+      if: failure()
+      run: |
+        cd "$RUNNER_TEMP/this_repo"
+        GIT_CURL_VERBOSE=1 GIT_TRACE=1 git push --verbose --force --prune \
+          "https://${USER}:${PERSONAL_TOKEN}@${REMOTE_REPO_URL}" \
+          'refs/heads/*:refs/heads/*' 2>&1 | tail -n 80
+      env:
+        USER: ${{ secrets.SUSTECH_GITLAB_SYNC_USER }}
+        PERSONAL_TOKEN: ${{ secrets.SUSTECH_GITLAB_SYNC_TOKEN }}
         REMOTE_REPO_URL: "mirrors.sustech.edu.cn/git/sustech-online/sustech-online-ng.git"
 
   build:
