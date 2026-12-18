@@ -70,7 +70,8 @@
     <li><a href="./transport/bustimer.html">🚌 巴士时刻表与车辆位置查看</a></li>
     <li><a href="/facility/">📍 校园街景</a></li>
     <li><a href="https://ncesnext.com/">⭐ 牛娃课程评价社区<Badge text="春季选课" type="danger"/></a></li>
-    <li><a href="./study/talks/">🎤 近日讲座</a></li>
+    <li><a href="/study/talks/talks-wx.html">🎤 近日讲座</a></li>
+    <li><a href="/study/talks/upload.html">📮 海报投稿与进度查询</a></li>
     </ul>
     </th>
   </tr>

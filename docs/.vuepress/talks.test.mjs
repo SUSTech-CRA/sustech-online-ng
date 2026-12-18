@@ -43,3 +43,21 @@ test('poster window includes exactly 30 calendar days across month and year boun
   assert.equal(posterWindowStart('2026-01-01'), '2025-12-03')
   assert.equal(posterWindowStart('2024-03-29'), '2024-02-29')
 })
+
+test('mini program home links to the WeChat lecture index and submission form', async () => {
+  const home = await readFile(new URL('../index-wx.md', import.meta.url), 'utf8')
+  const links = [...home.matchAll(/href="(\/study\/talks\/[^"]*)"/g)].map(m => m[1])
+  assert.deepEqual(links, ['/study/talks/talks-wx.html', '/study/talks/upload.html'])
+  const { runInNewContext } = await import('node:vm')
+  const helper = await readFile(new URL('./public/wx_helper.js', import.meta.url), 'utf8')
+  const context = {
+    URL, document: { baseURI: 'https://sustech.online/index-wx.html?utm_source=wx' },
+    window: { is_miniprogram: true, location: {}, addEventListener() {} },
+    MutationObserver: class { observe() {} }, setInterval() {}, setTimeout() {},
+  }
+  runInNewContext(helper, context)
+  for (const link of links) {
+    context.override_onclick({ currentTarget: { getAttribute: () => link } })
+    assert.equal(context.window.location.href, link)
+  }
+})

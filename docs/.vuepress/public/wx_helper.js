@@ -37,7 +37,8 @@ function override_onclick(event) {
     if (window.is_miniprogram) {
         let url = event.currentTarget.getAttribute('href');
 
-        let url_obj = new URL(url);
+        if (!url) return;
+        let url_obj = new URL(url, document.baseURI);
         let whitelist = new Set();
         whitelist.add("mirrors.sustech.edu.cn");
         whitelist.add("bus.sustcra.com");
