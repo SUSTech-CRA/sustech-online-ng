@@ -1,0 +1,1 @@
+var e=`/facility/campus-pano.jpg`;export{e as t};
