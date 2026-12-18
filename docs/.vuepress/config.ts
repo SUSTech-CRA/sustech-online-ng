@@ -7,6 +7,7 @@ import { sitemapPlugin } from "@vuepress/plugin-sitemap"
 import { defineUserConfig } from '@vuepress/cli'
 import { viteBundler } from '@vuepress/bundler-vite'
 import ProcessExitPlugin from './components/vite-plugin-vue-process-exit'
+import { extendTalkIndex } from './talks.mjs'
 import { runtimeCaching } from './cache.mjs'
 
 const ogprefix = 'og: http://ogp.me/ns#'
@@ -16,6 +17,7 @@ const color = '#49BF7C'
 const author = 'sustech.online'
 
 export default defineUserConfig({
+    extendsPage: extendTalkIndex,
     bundler: viteBundler({
         viteOptions: {
             ssr: {

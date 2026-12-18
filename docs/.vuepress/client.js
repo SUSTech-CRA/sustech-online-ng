@@ -12,6 +12,7 @@ import BusChartVue from './components/BusChartVue.vue'
 import Canteen from './components/Canteen.vue'
 import AdSenseInline from './components/adsense-inline.vue'
 import AdSenseDisplayAD from './components/adsense-displayad.vue'
+import TalkDesk from './components/TalkDesk.vue'
 import TalksTodayNav from './components/TalksTodayNav.vue'
 import { BusHomeV2 } from './components/bus-v2/index.mjs'
 import BusRouteV2 from './components/bus-v2/BusRouteV2.vue'
@@ -41,6 +42,7 @@ export default defineClientConfig({
     app.component("WeatherSpan", WeatherSpan)
     app.component("AdSenseInline", AdSenseInline)
     app.component("AdSenseDisplayAD", AdSenseDisplayAD)
+    app.component('TalkDesk', TalkDesk)
     app.component("TalksTodayNav", TalksTodayNav)
     app.component("BusHomeV2", BusHomeV2)
     app.component("BusRouteV2", BusRouteV2)
