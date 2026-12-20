@@ -133,6 +133,14 @@ function revise() {
   message.value = error.value = ''
   mode.value = 'resubmit'
 }
+function submitQuery() {
+  // 小程序没有地址栏。仅响应手动提交，链接里的 id 仍按投稿编号校验。
+  if (code.value.trim() === '管理') {
+    window.location.assign('/admin/talks.html')
+    return
+  }
+  run(query)
+}
 async function query() {
   confirming.value = false
   result.value = null
@@ -187,7 +195,6 @@ onMounted(() => {
     <div v-if="!admin" class="bar">
       <button :disabled="busy" v-for="(label, key) in {submit:'海报投稿',query:'进度查询'}" :key="key"
         :class="{primary:mode===key}" @click="select(key)">{{ label }}</button>
-      <a href="/admin/talks.html">管理员登录</a>
     </div>
     <div v-else-if="signed" class="bar">
       <button v-for="(label,key) in {...labels,library:'讲座管理'}" :key="key"
@@ -225,7 +232,7 @@ onMounted(() => {
         <button v-if="mode==='resubmit'" type="button" @click="select('query');run(query)">取消编辑</button>
       </div>
     </form>
-    <form v-else-if="mode==='query'" @submit.prevent="run(query)">
+    <form v-else-if="mode==='query'" @submit.prevent="submitQuery">
       <label>投稿编号<input v-model="code" placeholder="TK-…" required @input="result=null;confirming=false" :disabled="busy"></label>
       <div class="bar">
         <button class="primary">查询进度</button>
@@ -352,7 +359,6 @@ onMounted(() => {
 .desk { --accent: var(--vp-c-accent, #167960); overflow-wrap:anywhere }
 .desk[aria-busy=true] { pointer-events:none; opacity:.72 }
 .bar { display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; margin:1rem 0 }
-.bar a { margin-left:auto; font-size:.9rem }
 form, article { display:grid; gap:1rem; margin:1.25rem 0; grid-template-columns:minmax(0,1fr) }
 input,textarea,button { font:inherit; color:inherit; background:transparent; border:1px solid #87969b80;
   border-radius:8px; box-sizing:border-box; padding:.65rem .9rem }
