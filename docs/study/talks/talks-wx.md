@@ -27,6 +27,7 @@ navbar: false
 
 ## 2026-12-23 周三
 
+- 11:00 - [《统计数科邀请报告》Wenxin Zhou 教授：统计数科邀请报告：含依赖数据的随机梯度下降——最优估计、遗憾与推断](2026-12-23T11-00-00_web_20f99c6b760e4634.md)
 - 16:30 - [《Math Colloquium 第325期》Yaozhong Hu Centennial Professor：有界域上一般时变随机抛物方程的Feynman-Kac公式及其应用](2026-12-23T16-30-00_web_3dbcb208b29382c5.md)
 
 ## 2026-12-22 周二
