@@ -12,44 +12,40 @@ sidebar: auto
 
 ## 打印/复印一体机地点
 
-> **提示**： 前去打印前可提前在[「打印点」页面（内网）](http://pms.sustech.edu.cn/client/new/cprintPc/printDev.html)确认打印点可用状态。
+> **提示**：可在[「打印点」页面（内网）](http://pms.sustech.edu.cn/client/new/cprintPc/printDev.html)确认打印点可用状态。
 
-|             名称             |  纸质  |                            功能                             |
-| :--------------------------: | :----: | :---------------------------------------------------------: |
-|        琳恩图书馆一楼彩色        |   A4   | <span style="color:#3eaf7c"> 打印,复印,扫描,支持彩色</span> |
-|        琳恩图书馆三楼彩色        |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-|      第一教学楼二楼彩色      |   A4   | <span style="color:#3eaf7c"> 打印,复印,扫描,支持彩色</span> |
-|      第一科研楼二楼彩色      |   A4   | <span style="color:#3eaf7c"> 打印,复印,扫描,支持彩色</span> |
-|      第一科研楼三楼黑白      |   A4   |                       打印,复印,扫描,                       |
-|      第二科研楼四楼彩色      |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-|      第二科研楼四楼黑白      | A4、A3 |                       打印,复印,扫描,                       |
-|      第二科研楼五楼彩色      |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-| 生物楼（第三科研楼）一楼彩色 | A4、A3 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-| 台州楼（第四科研楼）一楼黑白 | A4、A3 |                       打印,复印,扫描,                       |
-| 一丹图书馆一楼黑白 | A4、A3 | 打印,复印,扫描, |
-| 一丹图书馆二楼黑白 | A4、A3 | 打印,复印,扫描, |
-| 一丹图书馆二楼彩色 | A4、A3 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
-|       书院1栋大厅彩色        |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-|       书院2栋大厅黑白        |   A4   |                       打印,复印,扫描,                       |
-|       书院3栋大厅彩色        |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-|       书院3栋大厅黑白        |   A4   |                       打印,复印,扫描,                       |
-|       新生宿舍11栋2楼        |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-| 涵泳图书馆一楼彩色 | A4、A3 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
-|       教师公寓三栋一楼       |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-|       荔园1栋二楼彩色        |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-|       荔园1栋二楼黑白       |   A4   | 打印,复印,扫描  |
-|         创园一栋三楼         |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-|       创园五栋一楼黑白       |   A4   |                       打印,复印,扫描,                       |
-|       创园七栋一楼黑白       |   A4   |                       打印,复印,扫描,                       |
-|       创园九栋一楼彩色       |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-|       慧园1栋二楼彩色        |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-|       慧园5栋三楼黑白        | A4、A3 |                       打印,复印,扫描,                       |
-|    欣园二栋活动室一楼彩色    |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
-|       欣园四栋一楼彩色       |   A4   | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span>  |
+以下信息更新于 2026.12.23
 
-数据来自[联创打印系统](http://pms.sustech.edu.cn/client/new/cprintPc/printDev.html)。这些打印点的详细地图可以参考[校园地图](/#校园地图)。
+| 名称 | 纸张 | 功能 |
+| :---: | :---: | :---: |
+| 慧园1栋二楼彩色(W1-2F CO) | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 琳恩图书馆一楼 | A4 | 打印,复印,扫描 |
+| 琳恩图书馆三楼彩色1 | A4, A3 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 欣园二栋一楼彩色 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 荔园三栋一楼彩色 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 书院二栋一楼黑白 | A4 | 打印,复印,扫描 |
+| 书院三栋一楼彩色 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 生物楼一楼彩色（S1-1F CO） | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 台州楼一楼黑白（T1-1F BW） | A4 | 打印,复印,扫描 |
+| 创园一栋三楼 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 新生宿舍11栋2楼 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 涵泳图书馆一楼彩色 | A4, A3 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 一丹图书馆二楼黑白1 | A4 | 打印,复印,扫描 |
+| 一丹图书馆二楼彩色 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 一丹图书馆一楼黑白 | A4 | 打印,复印,扫描 |
+| 工学院南楼A2一楼彩色 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 工学院北楼一楼 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 行政服务中心一楼彩色 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 学生事务中心彩色 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 学生宿舍16栋1楼1 | A4, A3 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 第三教学楼一楼彩色 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 荔园六栋五楼彩色 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 荔园六栋三楼 | A4 | 打印,复印,扫描 |
+| 理学院一楼大厅 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 书院一栋一楼 | A4 | <span style="color:#3eaf7c">打印,复印,扫描,支持彩色</span> |
+| 一教一楼 | A4 | 打印,复印,扫描 |
 
-**虽然在打印系统上显示支持A3纸张，但实际上这些打印机一般不会装载A3纸张，也就无法打印出A3幅面的文档了。**
+打印点的详细地图可以参考[校园地图](/#校园地图)。
 
 ## 打印教程
 
@@ -57,8 +53,7 @@ sidebar: auto
 
 **（适用于大多数操作系统）**
 
-用浏览器打开联创网页：[http://pms.sustech.edu.cn](http://pms.sustech.edu.cn)，如果打不开可尝试[http://172.18.1.141](http://172.18.1.141)
-> **提示**： `pms.sustech.edu.cn`这个域名只在学校内网的DNS服务器（`172.18.1.92`和`172.18.1.93`）上提供（因为它不是一个*fully qualified domain name*，不会被公共的DNS服务器所收录）。如果哪天突然发现[http://pms.sustech.edu.cn](http://pms.sustech.edu.cn)打不开了但是[http://172.18.1.141](http://172.18.1.141)可以打开，可以考虑检查一下自己电脑是否采用了学校内网的DNS服务器。
+在**校园网**环境下，用浏览器打开联创网页：[http://pms.sustech.edu.cn](http://pms.sustech.edu.cn)
 
 点击云打印，登陆账户，按照提示操作。
 
@@ -70,7 +65,7 @@ sidebar: auto
 
 **仅限Windows系统**
 
-1. 在云打印主页下载驱动程序并安装：[下载链接（内网）](http://172.18.1.141/client/UniOpmClient_Setup.exe)
+1. 在云打印主页下载驱动程序并安装：[下载链接（内网）](http://pms.sustech.edu.cn/client/UniOpmClient_Setup.exe)
 
 2. 在电脑中找到所需打印的文档，然后点击右键选择打印；按照系统要求操作即可，操作完毕后可以在打印文档列表中找到该文档。
 
@@ -121,7 +116,7 @@ sidebar: auto
 
 多合一（将所需复印的多面文件复印至单面）
 
-5. **注意：在放置文件时，若是A4大小，请不要超过扫描机上方刻度的A4线位置，否则超出部分将无法被扫描并复印。**
+5. 部分设备上部有自动输稿器（ADF），可以自动连续进纸扫描/复印；也可抬起盖板，将原稿放在曝光玻璃上手动扫描/复印。**注意：在放置文件时，若是A4大小，请不要超过扫描机上方刻度的A4线位置，否则超出部分将无法被扫描并复印。**
 
 ## 扫描教程
 
@@ -132,7 +127,6 @@ sidebar: auto
 ![](./scan-ricoh/pms-p2.png)
 ![](./scan-ricoh/pms-p3.png)
 ![](./scan-ricoh/pms-p4.png)
-![](./scan-ricoh/pms-p5.png)
 ![](./scan-ricoh/pms-p6.png)
 ![](./scan-ricoh/pms-p7.png)
 ![](./scan-ricoh/pms-p8.png)
@@ -177,17 +171,11 @@ sidebar: auto
 
     ![](./scan-xerox/unifound-6.jpeg)
 
-    文件夹 → SCAN
+    文件夹 → SCAN（扫描仪的邮件发送系统已停用）
 
     文件会保存在你刷的校园卡的联创里，如图：
 
     ![](./scan-xerox/unifound-7.jpeg)
-
-    亦可选择直接发到自己的邮箱中，不过需要先再点击一开始的 `简单模式`，进入设置界面：
-
-    ![](./scan-xerox/unifound-8.jpeg)
-
-    选择 `手动输入`，输入自己的邮箱
 
 7. 点击机器上的开始
 
@@ -215,11 +203,11 @@ sidebar: auto
 
 初始页面
 
-4.地址填写：选择**本地文件夹**（扫描仪的邮件发送系统已失效）。
+4.地址填写：选择**本地文件夹**（扫描仪的邮件发送系统已停用）。
 
 确认页面
 
-6.页面转跳后进入初始页面，并可看到将要接收扫描邮件的电子邮箱。在此页面可设置扫描参数，并可继续添加电子邮件地址。确认无误后点击开始按键即开始扫描。
+6.页面转跳后进入初始页面，并可看到目标文件夹。在此页面可设置扫描参数。确认无误后点击开始按键即开始扫描。
 
 ![](./scan-fuji/scan-2-4.jpeg)
 
