@@ -43,6 +43,12 @@
 
 Reference 一键式操作，什么 GBT 7714-2015，APA，IEEE 格式都支持。
 
+## HumanPen 文档处理
+
+<https://humanpen.net/>
+
+提供文档改写、翻译、精简和引文格式转换；按积分计费，处理时需上传文档。
+
 ## Turnitin 查重
 
 <https://www.turnitin.com/>
